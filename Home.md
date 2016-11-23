@@ -1,4 +1,4 @@
-To do list:
+*To do list:
 *• Populate home page
 *• Populate about page
 *• Populate work page
